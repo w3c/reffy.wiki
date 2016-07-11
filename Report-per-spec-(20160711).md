@@ -69,7 +69,7 @@ Crawl info:
 
 Potential issue(s):
 - Missing references for WebIDL names: 
- * `WorkerNavigator` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `WorkerNavigator` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### Clipboard API and events
@@ -91,8 +91,8 @@ Crawl info:
 Potential issue(s):
 - Spec uses WebIDL but does not reference it normatively
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
- * `WorkerGlobalScope` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
+ * `WorkerGlobalScope` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### ContentEditable
@@ -180,7 +180,7 @@ Potential issue(s):
  * `ShadowRootMode` also defined in [Shadow DOM](http://w3c.github.io/webcomponents/spec/shadow/)
  * `ShadowRootInit` also defined in [Shadow DOM](http://w3c.github.io/webcomponents/spec/shadow/)
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
  * `HTMLSlotElement` defined in [Shadow DOM](http://w3c.github.io/webcomponents/spec/shadow/)
 
 
@@ -228,7 +228,7 @@ Potential issue(s):
 - WebIDL names also defined elsewhere: 
  * `JSON` also defined in [Push API](https://w3c.github.io/push-api/)
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
  * `Blob` defined in [File API](https://w3c.github.io/FileAPI/)
  * `FormData` defined in [XMLHttpRequest Standard](https://xhr.spec.whatwg.org/)
 
@@ -283,7 +283,7 @@ Crawl info:
 
 Potential issue(s):
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### Gyroscope Sensor
@@ -337,25 +337,6 @@ Potential issue(s):
  * `MouseEventInit` defined in [UI Events](https://w3c.github.io/uievents/)
 
 
-### HTML Standard
-
-Crawl info:
-- URL: [Editor's Draft](https://html.spec.whatwg.org/multipage/workers.html)
-- Shortname: workers
-
-Potential issue(s):
-- No normative references found
-- Spec uses WebIDL but does not reference it normatively
-- Unknown WebIDL names used: `ApplicationCache`, `DedicatedWorker`
-- Missing references for WebIDL names: 
- * `EventTarget` defined in [DOM Standard](https://dom.spec.whatwg.org/)
- * `OnErrorEventHandler` defined in [HTML 5.2](https://w3c.github.io/html/)
- * `EventHandler` defined in [HTML 5.2](https://w3c.github.io/html/)
- * `Window` defined in [HTML 5.2](https://w3c.github.io/html/)
- * `RequestCredentials` defined in [Fetch Standard](https://fetch.spec.whatwg.org/)
- * `MessagePort` defined in [HTML5 Web Messaging](https://www.w3.org/TR/webmessaging)
-
-
 ### HTML5 Web Messaging
 
 Crawl info:
@@ -389,7 +370,7 @@ Crawl info:
 Potential issue(s):
 - Unknown WebIDL names used: `DOMStringList`
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### Input Events
@@ -486,7 +467,7 @@ Crawl info:
 Potential issue(s):
 - Missing references for WebIDL names: 
  * `Window` defined in [HTML 5.2](https://w3c.github.io/html/)
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### Pointer Events - Level 2
@@ -497,22 +478,6 @@ Crawl info:
 
 Potential issue(s):
 - Spec uses WebIDL but does not reference it normatively
-- WebIDL names also defined elsewhere: 
- * `PointerEvent` also defined in [Pointer Events - Level 2](https://w3c.github.io/pointerevents/)
- * `PointerEventInit` also defined in [Pointer Events - Level 2](https://w3c.github.io/pointerevents/)
-
-
-### Pointer Events - Level 2
-
-Crawl info:
-- URL: [Initial URL](https://w3c.github.io/pointerevents/)
-- Shortname: no shortname
-
-Potential issue(s):
-- Spec uses WebIDL but does not reference it normatively
-- WebIDL names also defined elsewhere: 
- * `PointerEvent` also defined in [Pointer Events - Level 2](https://dvcs.w3.org/hg/pointerevents/raw-file/tip/pointerEvents.html)
- * `PointerEventInit` also defined in [Pointer Events - Level 2](https://dvcs.w3.org/hg/pointerevents/raw-file/tip/pointerEvents.html)
 
 
 ### Pointer Lock
@@ -608,11 +573,11 @@ Crawl info:
 
 Potential issue(s):
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
- * `WorkerNavigator` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
- * `WorkerType` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
+ * `WorkerNavigator` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
+ * `WorkerType` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
  * `MessagePort` defined in [HTML5 Web Messaging](https://www.w3.org/TR/webmessaging)
- * `WorkerGlobalScope` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `WorkerGlobalScope` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
  * `VisibilityState` defined in [Page Visibility 2](https://w3c.github.io/page-visibility/)
 
 
@@ -643,7 +608,7 @@ Crawl info:
 Potential issue(s):
 - Spec uses WebIDL but does not reference it normatively
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### Streams Standard
@@ -730,7 +695,7 @@ Crawl info:
 
 Potential issue(s):
 - Missing references for WebIDL names: 
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### User Interface Security and the Visibility API
@@ -799,7 +764,7 @@ Crawl info:
 Potential issue(s):
 - Missing references for WebIDL names: 
  * `Window` defined in [HTML 5.2](https://w3c.github.io/html/)
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
 
 
 ### Web IDL (Second Edition)
@@ -821,6 +786,25 @@ Crawl info:
 Potential issue(s):
 - Missing references for WebIDL names: 
  * `EventHandler` defined in [HTML 5.2](https://w3c.github.io/html/)
+
+
+### Web Workers
+
+Crawl info:
+- URL: [Editor's Draft](https://html.spec.whatwg.org/multipage/workers.html)
+- Shortname: workers
+
+Potential issue(s):
+- No normative references found
+- Spec uses WebIDL but does not reference it normatively
+- Unknown WebIDL names used: `ApplicationCache`, `DedicatedWorker`
+- Missing references for WebIDL names: 
+ * `EventTarget` defined in [DOM Standard](https://dom.spec.whatwg.org/)
+ * `OnErrorEventHandler` defined in [HTML 5.2](https://w3c.github.io/html/)
+ * `EventHandler` defined in [HTML 5.2](https://w3c.github.io/html/)
+ * `Window` defined in [HTML 5.2](https://w3c.github.io/html/)
+ * `RequestCredentials` defined in [Fetch Standard](https://fetch.spec.whatwg.org/)
+ * `MessagePort` defined in [HTML5 Web Messaging](https://www.w3.org/TR/webmessaging)
 
 
 ### WebGL Specification
@@ -881,5 +865,9 @@ Potential issue(s):
  * `ProgressEvent` also defined in [Progress Events](https://www.w3.org/TR/progress-events)
  * `ProgressEventInit` also defined in [Progress Events](https://www.w3.org/TR/progress-events)
 - Missing references for WebIDL names: 
- * `SharedWorker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
- * `Worker` defined in [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
+ * `SharedWorker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
+ * `Worker` defined in [Web Workers](https://html.spec.whatwg.org/multipage/workers.html)
+
+
+
+
