@@ -415,7 +415,7 @@ Potential issue(s):
 ### MediaStream Image Capture
 
 Crawl info:
-- URL: [Latest published version](https://www.w3.org/TR/image-capture)
+- URL: [Editor's Draft](https://w3c.github.io/mediacapture-image/)
 - Shortname: image-capture
 
 Potential issue(s):
@@ -461,7 +461,7 @@ Potential issue(s):
 ### Performance Timeline Level 2
 
 Crawl info:
-- URL: [Latest published version](https://www.w3.org/TR/performance-timeline-2)
+- URL: [Editor's Draft](https://w3c.github.io/performance-timeline/)
 - Shortname: performance-timeline-2
 
 Potential issue(s):
@@ -494,7 +494,7 @@ Potential issue(s):
 ### Preload
 
 Crawl info:
-- URL: [Latest published version](https://www.w3.org/TR/preload)
+- URL: [Editor's Draft](http://w3c.github.io/preload/)
 - Shortname: preload
 
 Potential issue(s):
@@ -717,7 +717,7 @@ Crawl info:
 Potential issue(s):
 - Missing references for WebIDL names: 
  * `Performance` defined in [High Resolution Time Level 2](https://w3c.github.io/hr-time/)
- * `PerformanceEntry` defined in [Performance Timeline Level 2](https://www.w3.org/TR/performance-timeline-2)
+ * `PerformanceEntry` defined in [Performance Timeline Level 2](https://w3c.github.io/performance-timeline/)
 
 
 ### Web Animations
